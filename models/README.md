@@ -8,7 +8,6 @@ serving slice are published; the remaining files have not been uploaded.
 | `kimi-k3-slice-Q3K-8L.gguf` | 5.26 GB | https://huggingface.co/HaithamalWaisy/kimi-k3-slice-Q3K-8L.gguf | The serving artifact of record: 8-layer prefix slice, Q3_K trunk, Q8_0 embeddings/output. Reproduce with recipe 10.3 in the paper. |
 | `kimi-k3-slice-TQ2-8L.gguf` | 3.96 GB | not published | 8-layer slice, all-TQ2 variant. Faster decode (3.4-4.0 tokens/s) at lower quality than Q3_K. |
 | `kimi-k3-16L-TQ2_0.gguf` | 7 MB | not published | Small 16-layer all-TQ2 test file used for build verification. |
-| `mmproj-BF16.gguf` | 904 MB | not published | MoonViT-V2 vision projector (BF16). Not used by the text-serving slice. |
 | `kimi-k3-merged-2exp.gguf` | 66.3 GB | https://huggingface.co/HaithamalWaisy/kimi-k3-merged | The merged full model (see below). |
 
 ## The merged full model

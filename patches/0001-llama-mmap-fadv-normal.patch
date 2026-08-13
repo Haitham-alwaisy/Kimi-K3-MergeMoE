@@ -1,0 +1,17 @@
+diff --git a/src/llama-mmap.cpp b/src/llama-mmap.cpp
+index ed572da7f..2ffa63ea0 100644
+--- a/src/llama-mmap.cpp
++++ b/src/llama-mmap.cpp
+@@ -448,8 +448,10 @@ struct llama_mmap::impl {
+         int flags = MAP_SHARED;
+         if (numa) { prefetch = 0; }
+ #ifdef __linux__
+-        if (posix_fadvise(fd, 0, 0, POSIX_FADV_SEQUENTIAL)) {
+-            LLAMA_LOG_WARN("warning: posix_fadvise(.., POSIX_FADV_SEQUENTIAL) failed: %s\n",
++        // let the kernel auto-detect the access pattern (NORMAL). do not force SEQUENTIAL
++        // (evicts pages after read, bad for repeated weight reads) or RANDOM (kills readahead).
++        if (posix_fadvise(fd, 0, 0, POSIX_FADV_NORMAL)) {
++            LLAMA_LOG_WARN("warning: posix_fadvise(.., POSIX_FADV_NORMAL) failed: %s\n",
+                     strerror(errno));
+         }
+         if (prefetch) { flags |= MAP_POPULATE; }

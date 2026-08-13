@@ -1,0 +1,2 @@
+token_embd\.weight=Q8_0
+output\.weight=Q8_0

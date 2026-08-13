@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS junk
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Logs and caches
+*.log
+cache_static.bin
+
+# Build output
+build/
+*.o
+*.a

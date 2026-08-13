@@ -30,6 +30,7 @@ incident is the most transferable engineering output.
 
 | Path | Contents |
 |---|---|
+| `paper/` | The research paper: `K3-MergeMoE-Paper.pdf` (full preprint, 23 pages, 6 figures). |
 | `merge/` | `moemerge.cpp`: the two-phase MergeMoE expert-merging utility (calibrate + merge), plus its `CMakeLists.txt`. |
 | `patches/` | `0001-llama-mmap-fadv-normal.patch`: the llama.cpp memory-mapping fix that prevents readahead-induced OOM. |
 | `scripts/` | Serving launcher plus the RL rollout corpus generators (`gen_corpus.py`, `gen_corpus_large.py`) and the n-gram cache builder (`build_cache.py`). |
@@ -93,7 +94,8 @@ llama-server -m <slice.gguf> --host 127.0.0.1 --port 8080 -np 1 \
 
 ## Links
 
-- Paper (Zenodo): [Kimi K3 Under Compute Constraints: Implementing MergeMoE to Take 14 Shards to 5GB on Consumer Hardware](https://doi.org/10.5281/zenodo.21922689)
+- Paper: [`paper/K3-MergeMoE-Paper.pdf`](paper/K3-MergeMoE-Paper.pdf)
+- Paper (Zenodo, DOI: 10.5281/zenodo.21922689): [Kimi K3 Under Compute Constraints: Implementing MergeMoE to Take 14 Shards to 5GB on Consumer Hardware](https://doi.org/10.5281/zenodo.21922689)
 - Model files: `models/`
 - Merged model (Hugging Face): [kimi-k3-merged](https://huggingface.co/HaithamalWaisy/kimi-k3-merged) (`kimi-k3-merged-2exp.gguf`, 66.3 GB)
 - Serving slice (Hugging Face): [kimi-k3-slice-Q3K-8L.gguf](https://huggingface.co/HaithamalWaisy/kimi-k3-slice-Q3K-8L.gguf) (5.3 GB)

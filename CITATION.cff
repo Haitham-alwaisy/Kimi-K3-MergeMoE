@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying paper, please cite it as below."
+title: "Kimi-K3-MergeMoE: Taking Kimi K3 from 14 Shards to a 5GB Serving Model on Consumer Hardware"
+authors:
+  - family-names: al-Waisy
+    given-names: Haitham
+    orcid: ""
+    email: haithamalwaisy@gmail.com
+abstract: >-
+  Code, recipes, and paper for merging Moonshot AI's Kimi K3 (a 2.8-trillion-parameter
+  MoE) into a dense 66.3 GB model and pruning/quantizing it to a serving 5.26 GB,
+  8-layer slice that runs on a 2019 laptop with 7.4 GB single-channel RAM.
+keywords:
+  - mixture-of-experts
+  - model merging
+  - quantization
+  - edge inference
+  - LLM compression
+license: Apache-2.0
+date-released: "2026-08-13"
+url: "https://github.com/Haitham-alwaisy/Kimi-K3-MergeMoE"
+preferred-citation:
+  type: preprint
+  authors:
+    - family-names: al-Waisy
+      given-names: Haitham
+  title: >-
+    Kimi K3 Under Compute Constraints: Implementing MergeMoE to Take 14 Shards
+    to 5GB on Consumer Hardware
+  doi: "10.5281/zenodo.21922689"
+  url: "https://doi.org/10.5281/zenodo.21922689"
+  year: 2026

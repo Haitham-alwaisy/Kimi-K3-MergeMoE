@@ -96,7 +96,7 @@ llama-server -m <slice.gguf> --host 127.0.0.1 --port 8080 -np 1 \
 - Model files: `models/`
 - Merged model (Hugging Face): [kimi-k3-merged](https://huggingface.co/HaithamalWaisy/kimi-k3-merged) (`kimi-k3-merged-2exp.gguf`, 66.3 GB)
 - Serving slice (Hugging Face): [kimi-k3-slice-Q3K-8L.gguf](https://huggingface.co/HaithamalWaisy/kimi-k3-slice-Q3K-8L.gguf) (5.3 GB)
-- Contact: haithamalwaisy@gmail.com
+- Contact: haithamalwaisy@gmail.com · [X/Twitter](https://x.com/HaithamalWaisy) · [YouTube](https://youtube.com/@haithamal-waisy)
 - Upstream source: [Unsloth Kimi-K3-GGUF](https://huggingface.co/unsloth/Kimi-K3-GGUF) and [Unsloth Kimi K3 guide](https://unsloth.ai/docs/models/kimi-k3)
 - Tooling: [llama.cpp](https://github.com/ggml-org/llama.cpp)
 

@@ -3,6 +3,8 @@
 All model files are hosted on **Hugging Face Hub**. The merged model and the
 serving slice are published; the remaining files have not been uploaded.
 
+**Author:** Haitham al-Waisy · Contact: haithamalwaisy@gmail.com · [X/Twitter](https://x.com/HaithamalWaisy) · [YouTube](https://youtube.com/@haithamal-waisy)
+
 | Model | Size | HF URL | Description |
 |---|---|---|---|
 | `kimi-k3-slice-Q3K-8L.gguf` | 5.26 GB | https://huggingface.co/HaithamalWaisy/kimi-k3-slice-Q3K-8L.gguf | The serving artifact of record: 8-layer prefix slice, Q3_K trunk, Q8_0 embeddings/output. Reproduce with recipe 10.3 in the paper. |

@@ -5,7 +5,7 @@ Public artifacts from a project that took Kimi K3 - a 2.8-trillion-parameter,
 ~5 GB, 8-layer slice that runs on a 2019 Lenovo ThinkPad L390 laptop (Intel
 Core i5-8265U, 7.4 GB usable single-channel DDR4, no discrete GPU).
 
-This repository contains the code, recipes, paper, and model files from the
+This repository contains the code, recipes, and model links from the
 project. It is a **research artifact**; see the disclaimer below.
 
 ## Summary
@@ -30,7 +30,6 @@ incident is the most transferable engineering output.
 
 | Path | Contents |
 |---|---|
-| `paper/` | The research paper (`kimi-k3-research-paper.md` and `.pdf`) and its six figures (`figures/`). |
 | `merge/` | `moemerge.cpp`: the two-phase MergeMoE expert-merging utility (calibrate + merge), plus its `CMakeLists.txt`. |
 | `patches/` | `0001-llama-mmap-fadv-normal.patch`: the llama.cpp memory-mapping fix that prevents readahead-induced OOM. |
 | `scripts/` | Serving launcher plus the RL rollout corpus generators (`gen_corpus.py`, `gen_corpus_large.py`) and the n-gram cache builder (`build_cache.py`). |
@@ -94,8 +93,6 @@ llama-server -m <slice.gguf> --host 127.0.0.1 --port 8080 -np 1 \
 
 ## Links
 
-- Paper (Markdown): `paper/kimi-k3-research-paper.md`
-- Paper (PDF): `paper/kimi-k3-research-paper.pdf`
 - Model files: `models/`
 - Merged model (Hugging Face): [kimi-k3-merged](https://huggingface.co/HaithamalWaisy/kimi-k3-merged) (`kimi-k3-merged-2exp.gguf`, 66.3 GB)
 - Serving slice (Hugging Face): [kimi-k3-slice-Q3K-8L.gguf](https://huggingface.co/HaithamalWaisy/kimi-k3-slice-Q3K-8L.gguf) (5.3 GB)

@@ -95,7 +95,7 @@ llama-server -m <slice.gguf> --host 127.0.0.1 --port 8080 -np 1 \
 ## Links
 
 - Paper: [`paper/K3-MergeMoE-Paper.pdf`](paper/K3-MergeMoE-Paper.pdf)
-- Paper (Zenodo, DOI: 10.5281/zenodo.21922836): [Kimi K3 Under Compute Constraints: Implementing MergeMoE to Take 14 Shards to 5GB on Consumer Hardware](https://doi.org/10.5281/zenodo.21922836)
+- Paper (Zenodo, DOI: 10.5281/zenodo.21922688): [Kimi K3 Under Compute Constraints: Implementing MergeMoE to Take 14 Shards to 5GB on Consumer Hardware](https://doi.org/10.5281/zenodo.21922688)
 - Model files: `models/`
 - Merged model (Hugging Face): [kimi-k3-merged](https://huggingface.co/HaithamalWaisy/kimi-k3-merged) (`kimi-k3-merged-2exp.gguf`, 66.3 GB)
 - Serving slice (Hugging Face): [kimi-k3-slice-Q3K-8L.gguf](https://huggingface.co/HaithamalWaisy/kimi-k3-slice-Q3K-8L.gguf) (5.3 GB)

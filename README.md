@@ -116,11 +116,12 @@ This repository is a research artifact, not a production release.
 
 - The model files are **quantized and pruned slices** of the merged model,
   not the base model and not the native 2.8 T release.
-- The ~77-78% top-1 quality-retention figure referenced in the paper is a
-  **theoretical estimate**, not a measurement. No end-to-end benchmarks were
-  run on the merged model or the slice; the figure is derived from Unsloth's
-  published ~78.9% top-1 for the 1-bit source and the MergeMoE paper's
-  near-lossless merge claim. It must be independently confirmed before the
+- The ~77-78% top-1 quality-retention figure previously referenced is now
+  treated as an **optimistic upper bound**, not a reliable estimate. No
+  end-to-end benchmarks were run on the merged model or the slice. The
+  MergeMoE paper only validates 2:1 compression ratios, not the 448:1
+  ratio used here; actual quality retention is unknown and may be
+  substantially lower. It must be independently confirmed before the
   model is used for any quality-critical purpose.
 - Measured performance numbers in the paper reflect the specific reference
   hardware described above and will not transfer to other machines.
